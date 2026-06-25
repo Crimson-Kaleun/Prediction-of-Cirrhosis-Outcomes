@@ -1,0 +1,38 @@
+[project]
+name = "prediction-of-cirrhosis"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Aleksey Bondarev",email = "aleksey.bondarev@csdevents.com"}
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "wandb>=0.24.1,<0.25",
+]
+
+[tool.poetry]
+packages = [{include = "prediction_of_cirrhosis", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pandas = "^2.0.0"
+numpy = "^1.24.0"
+scikit-learn = "^1.3.0"
+catboost = "^1.2.0"
+python-dotenv = "^1.0.0"
+optuna = "^3.3.0"
+matplotlib = "^3.7.0"
+seaborn = "^0.12.0"
+joblib = "^1.3.0"
+setuptools = "^69.0.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.0.0"
+black = "^23.0.0"
+flake8 = "^6.0.0"
+mypy = "^1.0.0"
